@@ -1,0 +1,1 @@
+Học sinh, sinh viên, giáo viên và nhân viên chụp ảnh bảng trắng sau mỗi lần học/họp nhưng không thể dùng lại, mất thời gian để nhập lại mỗi lần. Chúng tôi dùng AI chuyển ảnh thành text chỉnh sửa được trong vài giây, tối ưu cho chữ viết tay. 30% user quay lại trong 7 ngày.
